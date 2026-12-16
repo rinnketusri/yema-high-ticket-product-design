@@ -20,6 +20,6 @@ npx skills add rinnketusri/yema-high-ticket-product-design
 
 - SKILL.md：技能入口
 - references/specification-v1.0.md：完整案例校准版开发规范
-- references/min-example.md：Min设计示例，用于表达校准，不代表已发售产品或实际业绩
+- references/product-design-template.md：产品设计模板，用于表达校准，不代表已发售产品或实际业绩
 
 资料缺失或冲突会保留待确认，不编造价格、资质、服务次数或成功案例。此仓库不含原始咨询逐字稿。
